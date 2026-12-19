@@ -21,7 +21,7 @@ button svg,header svg{display:block;width:20px;height:20px;stroke:currentColor;s
 header,.end,.unit,#tools,#brand,#copy>div,#player,#chapters,#time{display:flex;align-items:center}
 header{position:fixed;top:max(3.9vh,env(safe-area-inset-top),22px);left:var(--pad);right:var(--pad);justify-content:space-between;pointer-events:none}
 #brand{gap:13px}
-#brand>svg{width:37px;height:37px;color:var(--accent);stroke-width:1.6}
+#brand>img{width:39px;height:39px;object-fit:contain;filter:drop-shadow(0 1px 3px #14271e55)}
 h1{font-size:clamp(20px,1.67vw,32px);letter-spacing:.085em;font-weight:650;margin:0}
 .unit{border-left:1px solid var(--line);padding-left:16px;height:19px;color:var(--sub);font-size:12px;font-weight:600;letter-spacing:.135em;white-space:nowrap}
 .end{gap:22px;color:var(--sub);font-size:12px;letter-spacing:.09em}
@@ -71,11 +71,11 @@ h2{font-size:clamp(24px,min(2.52vw,4.6vh),50px);font-weight:650;line-height:1.24
 #load div{border-radius:50%;border:2px solid #a6bfac;border-top-color:#17513f;width:32px;height:32px;animation:load 1s linear infinite}
 @keyframes load{to{transform:rotate(1turn)}}
 @media(max-width:1040px){#player #chapters{gap:18px;position:static;transform:none}#chapters button{letter-spacing:0}#player>div{gap:5px}}
-@media(max-width:810px){#player #chapters{display:none}#player{margin-top:2px}#copy{max-width:100%}.end{gap:12px;font-size:11px}.unit{padding-left:10px;font-size:10px;letter-spacing:.08em}#brand{gap:9px}#brand>svg{width:30px;height:30px}#full{width:34px;height:34px}}
+@media(max-width:810px){#player #chapters{display:none}#player{margin-top:2px}#copy{max-width:100%}.end{gap:12px;font-size:11px}.unit{padding-left:10px;font-size:10px;letter-spacing:.08em}#brand{gap:9px}#brand>img{width:30px;height:30px}#full{width:34px;height:34px}}
 @media(max-width:560px){body{--pad:20px;--lower:21px}#brand{gap:7px}h1{font-size:19px}.unit{font-size:10px;height:14px}.end{gap:9px;letter-spacing:.01em}.end span::before{display:none}#lead{font-size:24px}#copy>div{font-size:11px}#note{font-size:14px;min-height:3.28em}#tag{font-size:12px;padding:6px 9px}#matte{background:linear-gradient(0deg,#f7f8ee 0%,#eff3e8eb 17%,transparent 37%)}.nature #matte{background:linear-gradient(0deg,#0b180ff0 0%,#161b10bf 19%,transparent 44%),linear-gradient(180deg,#10221bbb,transparent 22%)}}
 @media(max-width:390px){.unit{padding-left:6px;font-size:9px;letter-spacing:0}.end span{font-size:10px;letter-spacing:0}}
 @media(max-width:359px){.unit{display:none}} @media(max-height:650px){body{--lower:10px}header{top:15px}h2{font-size:23px;margin:4px 0}#note{font-size:13px}#copy{margin-bottom:3px}#player{margin-top:0}#run{width:36px;height:36px}#progress{height:21px}}
-@media(max-height:495px){body{--pad:20px;--lower:6px}header{top:9px}#brand>svg{height:25px;width:25px}h1{font-size:17px}#copy{margin:0}#copy>div{display:none}#lead{font-size:19px}#note{font-size:12px;line-height:1.42;min-height:0;max-width:462px}#progress{height:17px}#full{width:30px;height:30px}#run,#replay,#tools button{width:31px;height:31px}#player #chapters{display:none}#matte{background:linear-gradient(0deg,#f7f8ee,transparent 40%)}.nature #matte{background:linear-gradient(0deg,#081a11ed,transparent 45%),linear-gradient(180deg,#10221bbb,transparent 22%)}}
+@media(max-height:495px){body{--pad:20px;--lower:6px}header{top:9px}#brand>img{height:25px;width:25px}h1{font-size:17px}#copy{margin:0}#copy>div{display:none}#lead{font-size:19px}#note{font-size:12px;line-height:1.42;min-height:0;max-width:462px}#progress{height:17px}#full{width:30px;height:30px}#run,#replay,#tools button{width:31px;height:31px}#player #chapters{display:none}#matte{background:linear-gradient(0deg,#f7f8ee,transparent 40%)}.nature #matte{background:linear-gradient(0deg,#081a11ed,transparent 45%),linear-gradient(180deg,#10221bbb,transparent 22%)}}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 #brand h1{letter-spacing:-.03em;white-space:nowrap;font-weight:640}
 .end{letter-spacing:.02em}
@@ -89,7 +89,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 @media(max-width:810px){#copy{max-width:100%}#copy>div{letter-spacing:.05em}#note{min-height:2.95em}}
 @media(max-width:560px){#brand h1{font-size:17px}.unit{letter-spacing:.016em;padding-left:7px}.end{font-size:10px;gap:6px}.end span{max-width:68px;text-align:right;line-height:1.13}#copy>div{font-size:10px;line-height:1.32;gap:6px}#copy .dash{width:15px}#lead{font-size:clamp(21px,6.35vw,28px)}#note{min-height:4.32em}#tag{font-size:11px}}
 @media(max-width:390px){#copy>div{font-size:9.3px;letter-spacing:.035em}#brand h1{font-size:16px}}
-@media(max-width:355px){#brand>svg{width:23px}#brand h1{font-size:15px}#note{font-size:13px}#copy>div{font-size:8.6px;letter-spacing:.01em}}
+@media(max-width:355px){#brand>img{width:23px}#brand h1{font-size:15px}#note{font-size:13px}#copy>div{font-size:8.6px;letter-spacing:.01em}}
 @media(max-height:495px){#lead{font-size:19px}#note{font-size:12px;min-height:0;line-height:1.34;max-width:75ch}}
 
 </style>
@@ -100,9 +100,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <div id="matte"></div>
 <div id="label" aria-hidden="true"><svg><path id="leader"/><circle id="pin" r="4"/></svg><span id="tag"></span></div>
 <div id="fade"></div>
-<header><div id="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" aria-hidden="true" style="fill:currentColor;stroke:none">
-<path d="M28 0c8 10 8 18 0 27-8-9-8-17 0-27M1 9c15 2 21 14 23 27C17 27 4 29 1 9M55 9C40 11 34 23 32 36c7-9 20-7 23-27M28 33c4 6 6 10 0 21-6-11-4-15 0-21M7 30c9 1 15 6 17 16-8-4-14-9-17-16M49 30c-9 1-15 6-17 16 8-4 14-9 17-16"/>
-</svg>
+<header><div id="brand"><img src="mark-ink.svg?v=7" alt="">
 
 <h1>ReWildDart</h1><span class="unit">GY–02F</span></div>
 <div class="end"><span>Concept animation</span><button id="full" aria-label="Full screen" title="Full screen (F)"><svg viewBox="0 0 24 24"><path class="on" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><path class="off" d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></svg></button></div></header>
@@ -157,6 +155,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
 <script>"use strict";
 const $=s=>document.getElementById(s);
 function fail(err){
+ if(location.search.includes("bench")){console.warn(err.message);parent.postMessage("benchStill","*");return}
  if(document.querySelector('#slides'))return
  const cn=location.search.includes('lang=zh');const DURATION=39,phases=cn?[[0, "装载", "一枚一格，隔离收纳", "纸臂向种托一侧弯拢。相邻种镖由格壁隔开，减少支臂缠绕。"], [5.2, "释放", "独立移出，打开格盒", "将最外一格移到独立释放位。半槽分离后留在排播器上，供下一次使用。"], [9.8, "回展", "三条纸臂自然回展", "纸臂在干燥状态下依靠弹性展开。空气阻力会减缓臂端运动。"], [17.5, "着地", "种托先触地，支臂缓冲", "气流使支臂向上弯曲。画面模拟种托先着地、弹跳后逐渐停稳的情形。"], [23.2, "浅埋", "木卷吸湿，旋转伸长", "支臂获得足够支撑时，木卷吸湿产生的推力才能将种托送入表层松土。"], [32.4, "回干", "木卷回缩，种托留在土中", "若土壤对种托的抗拔力足够大，滑舌便会退出，种托留在浅层沙土里。"]]:[
  [0,'Storage','One dart per cell','The paper arms fold around the seed capsule. Cell walls keep neighboring arms apart.'],
@@ -175,7 +174,7 @@ function fail(err){
  let i=0
  function step(k){i=k;panel.children[0].src='motion-'+k+'.webp';panel.children[1].textContent=(k+1)+' / 6　'+phases[k][2];panel.children[2].textContent=phases[k][3]}
  panel.lastChild.onclick=()=>step((i+1)%6)
- addEventListener('message',e=>{if(e.source===parent&&e.data.action==='jump'){let j=phases.findIndex(a=>a[0]===e.data.val);if(j!==-1)step(j)}})
+ addEventListener('message',e=>{if(e.source===parent&&e.data.action==='jump'){let j=phases.findIndex((a,i)=>a[0]<=e.data.val&&(!phases[i+1]||phases[i+1][0]>e.data.val));if(j!==-1)step(j)}})
  step(0);parent.postMessage('rdReady','*')
 }
 (async function(){
@@ -306,6 +305,71 @@ for(let i=0;i<2;i++){
  edgebox(a,12,5.03*h,0,31.9,9.87,19.92);
  for(let j=0;j<3;j++)block(a,rail,23.6+j*.69,h*9.53,9.964,.30,.45,.035)
 }
+
+// Product inspection uses the same geometry as the animation.
+if(location.search.includes('bench')){
+ for(const el of document.querySelectorAll('header,footer,#label,#fade,#load,#matte'))el.hidden=true
+ document.head.insertAdjacentHTML('beforeend','<style>[hidden]{display:none!important}#plate{background:radial-gradient(ellipse at 52% 38%,#fffef7,#e2e7d9 82%)}#film{cursor:grab;touch-action:pan-y}#film:active{cursor:grabbing}</style>')
+ cv.tabIndex=0
+ cv.setAttribute('aria-label','Rotate the GY–02F with arrow keys / 方向键旋转种镖')
+ land.visible=false;rack.visible=false
+ const presets=[
+ // orbit, elevation, image roll, center along shaft, vertical span, arm angle, extension, detached cup
+ [-.84,.14,-.55,18,65,1,0,0],
+ [-.36,.29,-.12,12,37,0,0,0],
+ [-1.21,.15,-.25,21,67,1,0,0],
+ [-.26,.07,-.36,10,30,1,6,0],
+ [-.12,.14,-.22,2.5,16,1,0,5.5]]
+ let mode=0,pose=presets[0].slice(),dest=pose.slice(),zoom=1,drawId=0,mouse=null
+ function renderPart(){
+  drawId=0
+  let more=false
+  for(let i=0;i<pose.length;i++){
+   const diff=dest[i]-pose[i]
+   if(Math.abs(diff)>.002){pose[i]+=diff*.38;more=true}else pose[i]=dest[i]
+  }
+  const [az,el,roll,center,span,spread,ext,gap]=pose
+  const target=V(center,0,0),distance=span*max(1,1.13/cam.aspect)/(2*zoom*Math.tan(14*PI/180))
+  cam.position.set(sin(az)*cos(el),sin(el),cos(az)*cos(el)).multiplyScalar(distance).add(target)
+  cam.lookAt(target);cam.rotateZ(roll)
+  tail.rotation.x=PI/3
+  for(let i=0;i<3;i++)flex(i,spread)
+  extend(ext);pod.position.x=-ext-gap
+  cell.visible=mode===1&&spread<.15
+  for(let i=0;i<2;i++)halves[i].position.y=(2*i-1)*spread*36
+  tail.visible=mode!==3&&mode!==4
+  rd.render(sc,cam)
+  if(more)redraw()
+ }
+ function redraw(){if(!drawId)drawId=requestAnimationFrame(renderPart)}
+ function pick(i){
+  if(!Number.isInteger(i)||!presets[i])return
+  mode=i;dest=presets[i].slice();zoom=1
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)pose=dest.slice()
+  redraw()
+ }
+ function rotate(x,y){dest[0]-=x*.012;dest[1]=cl(dest[1]+y*.009,-1.35,1.35);redraw()}
+ function sizePart(){
+  rd.setPixelRatio(min(devicePixelRatio,2));rd.setSize(innerWidth,innerHeight,false)
+  cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();redraw()
+ }
+ addEventListener('resize',sizePart)
+ addEventListener('message',e=>{
+  if(e.source!==parent||!e.data)return
+  const {action,val}=e.data
+  if(action==='part')pick(val)
+  if(action==='zoom'){zoom=cl(zoom*(val>0?1.2:1/1.2),.55,2.35);redraw()}
+  if(action==='rotate')rotate(32,0)
+ })
+ cv.onpointerdown=e=>{mouse=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);cv.focus({preventScroll:true})}
+ cv.onpointermove=e=>{if(!mouse)return;rotate(e.clientX-mouse[0],e.clientY-mouse[1]);mouse=[e.clientX,e.clientY]}
+ cv.onlostpointercapture=()=>mouse=null
+ cv.ondblclick=()=>pick(mode)
+ cv.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();rotate((e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0)*14,(e.key==='ArrowUp'?1:e.key==='ArrowDown'?-1:0)*14)}else if(e.key==='Home')pick(mode)}
+ cv.onwebglcontextlost=()=>parent.postMessage('benchStill','*')
+ sizePart();parent.postMessage('benchReady','*');return
+}
+
 // Bake the inactive, still-folded carriers into instances, independent of the moving sheet geometry.
 const grid=[];for(let iz=0;iz<3;iz++)for(let ix=0;ix<4;ix++){if(ix+iz>0)grid.push([-32*ix,0,-20*iz])}
 const dummy=new T.Matrix4;
@@ -454,59 +518,22 @@ crumbs(near,1,1010,4250);crumbs(rear,-1,1080,4450);crumbs(section,0,1080,4950);
 const crease=mesh(section,new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color:0x100601,map:shadowTex,transparent:true,opacity:.86,depthWrite:false}),0,0,cutZ+.13);
 const seedShade=mesh(section,new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color:0x170c04,map:shadowTex,transparent:true,opacity:.92,depthWrite:false}),0,0,cutZ+.16);
 
-const charcoal=mat(0xffffff,{map:tex.wood,roughness:.94,bumpMap:tex.mudn,bumpScale:.11,flatShading:true});
-function fireDebris(){
- const cache=rng;rng=2924;
- // Flat pieces of burnt bark among islands of ash
- let chips=batch(rear,new T.DodecahedronGeometry(1),mat(0xffffff,{roughness:.94,flatShading:true}),495,true);
- for(let i=0;i<495;i++){
-  let x=rand(-58,63),z=rand(-64,-3),r=rand(.16,1.3)**2,k=rand();
-  if(abs(x-26)<7&&abs(z+23)<4)r*=.18;
-  addInstance(chips,i,x,height(x,z)+.02,z,1.7*r,.22*r,.54*r,k<.24?0x837c71:k<.59?0x211e1c:0x43413c,rand(-.26,.26),rand(-3,3),rand(-.15,.15))
- }
- const chars=[];
- function stem(x,y,z,X,Y,Z,w,t,col){
-  let a=V(x,y,z),b=V(X,Y,Z),dv=b.clone().sub(a),L=dv.length();
-  chars.push([a.lerp(b,.5),new T.Quaternion().setFromUnitVectors(V(0,1,0),dv.normalize()),w,L,col,t])
- }
- function stump(x,z,H,r,lean){
-  let y=height(x,z)-.49,xx=x+lean*H,zz=z+.11*H;
-  stem(x,y,z,xx,y+H,zz,r,r*.61,0x514b45);
-  for(let i=0;i<12;i++){
-   let an=TAU*i/12,co=cos(an)*r,si=sin(an)*r,l=rand(.79,1.09);
-   stem(x+co*.87,y,z+si*.87,x+lean*H*l+co*.59,y+H*l,zz+si*.62,.16*r,.12*r,i%5?0x423b37:0x9e938a)
-  }
-  for(let i=0;i<5;i++){
-   let a=TAU*i/5,dx=cos(a)*r*rand(1.6,3),dz=sin(a)*r*2.2;
-   stem(x,y+r*.93,z,x+dx,y+.38,z+dz,r*.48,.08,0x39332e)
-  }
-  stem(x+lean*H*.55,y+H*.55,z+.04*H,x+lean*H+.29*H,y+H*.78,z-.17*H,r*.36,.13,0x47413c)
- }
- stump(-26,-17,12,2.35,-.21);stump(56,-15,9,1.55,.11);stump(-17,-38,9,1.32,.21);stump(75,-47,18,1.67,.05);
- for(let [x,z,L,a,R] of [[-17,-8,12,2.0,.54],[-16,-19,11,2.94,1.19],[-12,-14,10,2.11,.51],[44,-9,16,-.39,1.16],[3,-31,30,2.99,1.28],[-29,-27,29,.68,1.84],[-23,-8,5.4,.39,.19]]){
-  let X=x+cos(a)*L,Z=z+sin(a)*L,y=height(x,z)+R*.53,Y=height(X,Z)+R*.44;
-  stem(x,y,z,X,Y,Z,R,R*.62,0x514b45);
-  for(let k=0;k<5;k++){
-   let q=rand(.06,.91),dx=mix(x,X,q),dz=mix(z,Z,q),dy=mix(y,Y,q);
-   stem(dx,dy,dz,dx+cos(a+1.2)*L*.19,dy+rand(.4,3.7),dz+sin(a+1.2)*L*.19,R*rand(.22,.41),.15*R,0x2c2725)
+// Sparse stubble and dry grass tufts bordering the bare patch.
+{
+ const save=rng
+ rng=3561
+ const grass=batch(rear,new T.CylinderGeometry(.012,.13,1,5),mat(0xffffff,{roughness:1}),1120,true)
+ for(let i=0;i<80;i++){
+  let X=rand(-98,99),Z=rand(-94,-39),H=rand(4,23)
+  if(i<6){X=[-34,51,-12,63,-49,44][i];Z=rand(-30,-10);H=rand(2,7)}
+  for(let j=0;j<14;j++){
+   const a=rand(-.85,.85),b=rand(-.35,.48),L=H*rand(.41,1.25)
+   const x=X+rand(-.95,.95),z=Z+rand(-.75,.75),y=height(x,z)
+   addInstance(grass,i*14+j,x-sin(a)*L*.5,y+cos(b)*cos(a)*L*.5-.3,z+sin(b)*cos(a)*L*.5,1,L,1,[0xc5b379,0x938445,0xa5a560,0x7a8141,0xd6b883,0xcbb783][floor(rand(0,6))],b,0,a)
   }
  }
- const trunk=new T.CylinderGeometry(.57,1,1,12,11),tp=trunk.attributes.position,vcol=[];
- for(let i=0;i<tp.count;i++){
-  const x=tp.getX(i),y=tp.getY(i),z=tp.getZ(i),a=Math.atan2(z,x),k=1+.16*sin(7*a+1.2)+.08*sin(a+37*y)+.11*cos(3*a+22*y);
-  tp.setXYZ(i,k*x+.12*sin(y*8.5),y+.039*sin(a*3)*pow(y+.5,9),k*z+.10*cos(6*y));
-  let ash=rand(.54,1.61)*(i%13===3?2.35:1);vcol.push(ash,ash,ash)
- }
- trunk.setAttribute('color',new T.Float32BufferAttribute(vcol,3));trunk.computeVertexNormals();charcoal.vertexColors=true;
- const burntWood=batch(rear,trunk,charcoal,chars.length,true);
- chars.forEach(([p,q,r,h,col],i)=>{dummy.compose(p,q,V(r,h,r));burntWood.setMatrixAt(i,dummy);burntWood.setColorAt(i,c(col))});
- // Only a few broken, straw-coloured stems remain.
- let dry=batch(rear,new T.CylinderGeometry(.02,.086,1,4),mat(0x9b825f),21,true);
- for(let i=0;i<21;i++){let [x,z]=[[-19,-13],[29,-13],[43,-8],[-26,-5],[12,-42],[6,-18],[50,-34]][floor(i/3)],H=rand(1.1,4.34);
-  addInstance(dry,i,x+rand(-1,1),height(x,z)+H*.30,z,1,H,1,0xe5c49f,rand(-.5,.5),rand(-1,1),rand(-.83,.83))}
- rng=cache
+ rng=save
 }
-fireDebris();
 // Fine rain, growing beads and the gradual change in reflectance are the moisture cue.
 const rain=group(land),streakM=new T.LineBasicMaterial({transparent:true,color:0xddf3f7,opacity:.38,depthWrite:false});
 const streakN=360,lineG=new T.BufferGeometry(),drops=[];for(let j=0;j<streakN;j++)drops.push([rand(-52,65),rand(-42,21),rand(),rand(.6,1.4),rand(.9,2.2)]);
@@ -517,7 +544,7 @@ for(let i=0;i<14;i++){
  let b=group(dew),u=rand(.04,.93);ell(b,water,0,0,0,1,.8,1);ell(b,glisten,-.40,.53,.40,.19,.083,.13);
  beads.push([b,u,rand(.11,.47),rand(0,1)])
 }
-const wetSoil=c(0xaf9074),drySoil=c(0xffd5ab),foggy=new T.FogExp2(0x979963,.006);
+const wetSoil=c(0xaf9074),drySoil=c(0xffe6bd),foggy=new T.FogExp2(0x979963,.006);
 function weather(t,a){
  let wet=s(23.4,27.3,t)-.69*s(32.55,38,t),flow=s(23.0,24.2,t)-s(26.3,28.1,t);
  rain.visible=flow>0;
@@ -806,10 +833,7 @@ function cameraPath(t){
  return distance
 }
 
-// Match the distant ground to the same defocused forest that is behind it.
-
-// A distant burn scar. Broken snags and erosion lines are drawn once at several
-// distances. The foreground soil, cinders, splintered wood and shadows are 3-D.
+// Grassland horizon. The surface and grass stems are rendered in 3D.
 const scarSky=paint(2560,1152,(g,w,h)=>{
  const initial=rng;rng=65028;
  let sky=g.createLinearGradient(0,0,0,h);
@@ -818,25 +842,8 @@ const scarSky=paint(2560,1152,(g,w,h)=>{
  for(let j=0;j<110;j++){
   g.fillStyle='rgba(255,236,209,'+rand(.008,.046)+')';g.beginPath();g.ellipse(rand(0,w),rand(100,470),rand(110,680),rand(1,39),rand(-.043,.043),0,TAU);g.fill()
  }
- function twig(x,y,X,Y,r,R,color){
-  const a=Math.atan2(Y-y,X-x),u=-sin(a),v=cos(a);g.fillStyle=color;g.beginPath();
-  g.moveTo(x+u*r,y+v*r);g.lineTo(X+u*R,Y+v*R);g.lineTo(X-u*R,Y-v*R);g.lineTo(x-u*r,y-v*r);g.closePath();g.fill()
- }
- function snag(x,y,H,C,th){
-  let base=x,l=rand(-.17,.17),Y=y;const n=7;
-  for(let i=0;i<n;i++){
-   let f=(i+1)/n,X=x+H*(l/n+rand(-.021,.021)),B=y-H*f,r=th*(1-f*.74);
-   twig(x,Y,X,B,r+th*.135,r,C);
-   if(i>0&&i<6&&rand()>.27){
-    let side=rand()>.5?-1:1,L=rand(.06,.23)*H,ax=x+side*L*.64,ay=Y-rand(.17,.66)*L,bx=ax+side*.43*L,by=ay-rand(.31,1.15)*L;
-    twig(x,Y,ax,ay,r*.66,r*.36,C);twig(ax,ay,bx,by,r*.37,r*.09,C);
-    if(rand()<.55)twig(ax,ay,ax+side*L*.59,ay-L*.18,r*.25,.3,C)
-   }
-   x=X;Y=B
-  }
- }
  for(let j=0;j<4;j++){
-  let ridge=[],tints=['#b7b1a8','#a29b92','#796f65','#564c44'],feet=['#c2b8a9','#afa397','#918579','#766656'];
+  let ridge=[],tints=['#b3bba5','#aaa982','#878d5e','#828348'],feet=['#c2bd9e','#b1b086','#b3a474','#c4a367'];
   for(let i=0;i<=w;i++){
    let f=noise(i/490,j*13+30)*119+noise(i/168,j+38)*47+noise(i/58,j*2)*17+noise(i/12,j*9)*6;
    ridge.push(174+j*97+f+sin(i*.005+j*6)*24)
@@ -847,17 +854,8 @@ const scarSky=paint(2560,1152,(g,w,h)=>{
    let x=floor(rand(0,w)),y=ridge[x]+rand(0,138);g.strokeStyle=rand()<.5?'rgba(225,210,192,.059)':'rgba(58,48,44,.037)';g.lineWidth=rand(.5,3.5);
    g.beginPath();g.moveTo(x,y);g.lineTo(x+rand(7,42),y+rand(7,20));g.stroke()
   }
-  for(let n=0;n<255-j*51;n++){
-   let x=floor(rand(0,w)),y=ridge[x]+rand(0,89);
-   let H=rand(.15,1)**2*[11,27,53,103][j];snag(x,y,H,['#9e9993','#857e77','#5b544d','#423b35'][j],H*rand(.009,.028))
-  }
  }
- let grad=g.createLinearGradient(0,597,0,h);grad.addColorStop(0,'#4f463d00');grad.addColorStop(1,'#2c2521');g.fillStyle=grad;g.fillRect(0,597,w,h-597);
- for(let i=0;i<300;i++){
-  let x=rand(-30,w),y=rand(597,946);g.lineWidth=rand(.6,6);
-  g.strokeStyle=rand()>.5?'#312a245e':'#c7b39938';g.beginPath();g.moveTo(x,y);g.lineTo(x+rand(2,68),y+rand(-9,20));g.stroke()
- }
- for(let [x,y,H,t] of [[91,850,460,13],[221,678,349,9],[332,648,213,7],[470,715,412,10],[526,735,235,6],[746,620,167,5],[821,737,366,8],[997,670,127,5],[1233,693,204,6],[1433,671,129,4],[1590,643,318,7],[1775,784,417,14],[1813,782,184,7],[1911,681,294,7],[2060,610,149,6],[2162,766,428,13],[2285,694,241,7],[2410,759,313,8]])snag(x,y,H,'#302a26',t);
+ let haze=g.createLinearGradient(0,597,0,h);haze.addColorStop(0,'#96724400');haze.addColorStop(1,'#755225');g.fillStyle=haze;g.fillRect(0,597,w,h-597);
  rng=initial
 });
 const forestUniforms={viewSize:{value:new T.Vector2()},pan:{value:0},pic:{value:scarSky}};
@@ -1002,8 +1000,8 @@ function update(t){
  let i=0;while(i<phases.length-1&&t>=phases[i+1][0])i++;
  if(sceneIndex!==i){
  sceneIndex=i;let p=phases[i];lead.textContent=p[2];description.textContent=p[3];$('number').textContent='0'+(i+1);
- $('detail').textContent=cn?['机载格盒 · 剖视','排播机构 · 剖视','干态释放 · 慢动作','火后裸地 · 慢动作 · 形变放大','吸湿过程 · 延时剖视','干燥过程 · 延时剖视'][i]:['Storage tray · Cutaway','Dispenser · Cutaway','Dry release · Slow motion','Burned ground · Slow motion · Flex exaggerated','Wetting · Time-lapse cutaway','Drying · Time-lapse cutaway'][i];
- document.body.classList.toggle('nature',i>=3);buttons.forEach((b,j)=>{b.setAttribute('aria-current',i===j?'step':'false')});
+ $('detail').textContent=cn?['机载格盒 · 剖视','排播机构 · 剖视','干态释放 · 慢动作','草地裸斑 · 慢动作 · 形变放大','吸湿过程 · 延时剖视','干燥过程 · 延时剖视'][i]:['Storage tray · Cutaway','Dispenser · Cutaway','Dry release · Slow motion','Sandy patch · Slow motion · Flex exaggerated','Wetting · Time-lapse cutaway','Drying · Time-lapse cutaway'][i];
+ document.body.classList.toggle('nature',i>=3);document.querySelector('#brand img').src=i>=3?'mark.svg?v=7':'mark-ink.svg?v=7';buttons.forEach((b,j)=>{b.setAttribute('aria-current',i===j?'step':'false')});
  }
  let fade=s(17.12,17.5,t)-s(17.51,17.74,t)+s(38.63,39,t)+(+cycled)*(1-s(0,.45,t));
  if(!play||drag||(!again&&t>38)){fade=0}
